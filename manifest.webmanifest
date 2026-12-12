@@ -1,0 +1,10 @@
+{
+  "name": "BOSS 挑戰紀錄",
+  "short_name": "BOSS紀錄",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#080808",
+  "theme_color": "#080808",
+  "lang": "zh-Hant"
+}
